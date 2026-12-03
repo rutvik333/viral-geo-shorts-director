@@ -1,0 +1,41 @@
+{
+  "meta": {"title": "Demo (synthetic world)", "lang": "en", "duration": 12.0, "fps": 30, "mood": "geo_curious"},
+  "geo": {"custom": {"rockies": {"polygon": [[-125,49],[-118,50],[-112,47],[-108,41],[-106,36],[-109,35],[-114,40],[-118,45]]}}},
+  "captions": [
+    {"t0": 0.2, "t1": 2.0, "text": "Why do 80% of all Americans"},
+    {"t0": 2.0, "t1": 4.0, "text": "live east of this line?"},
+    {"t0": 4.2, "t1": 6.6, "text": "especially the Rocky Mountains"},
+    {"t0": 6.8, "t1": 9.5, "text": "the US and Russia are closer"},
+    {"t0": 9.6, "t1": 11.8, "text": "than you think"}
+  ],
+  "shots": [
+    {"id": 1, "t0": 0.0, "t1": 4.2, "mode": "satellite",
+     "camera": {"from": {"lon": -98, "lat": 36, "zoom": 4.5, "pitch": 40, "bearing": 0}, "to": {"lon": -98, "lat": 41, "zoom": 4.2, "pitch": 42, "bearing": -3}},
+     "layers": [
+       {"type": "region", "ref": "US", "t0": 0.1, "fill": {"flag": "US"}, "outline": {"glow": "#4DD0FF"}},
+       {"type": "line", "style": "meridian", "pts": [[-100, 25], [-100, 50]], "t0": 1.6, "draw": 0.6},
+       {"type": "counter", "from": 0, "to": 80, "suffix": "%", "at": [-84, 38], "t0": 2.2, "color": "#2EC8F5", "badge": "EAST", "people": {"count": 10, "lit": 8}},
+       {"type": "counter", "from": 0, "to": 20, "suffix": "%", "at": [-116, 40], "t0": 2.8, "color": "#F4980E", "badge": "WEST"}
+     ]},
+    {"id": 2, "t0": 4.2, "t1": 8.0, "mode": "satellite", "transition_in": "whip",
+     "camera": {"from": {"lon": -112, "lat": 42, "zoom": 5.6, "pitch": 45, "bearing": 8}, "to": {"lon": -110, "lat": 41, "zoom": 5.9, "pitch": 47, "bearing": 4}},
+     "layers": [
+       {"type": "region", "ref": {"custom": "rockies"}, "t0": 4.6, "fill": {"color": "#FFC21A", "alpha": 0.8}, "outline": {"glow": "#FFD43B"}},
+       {"type": "label", "text": "Rocky Mountains", "style": "outline", "curve_along": [[-122, 49], [-114, 44], [-108, 37]], "t0": 4.9, "size": 54},
+       {"type": "pin", "kind": "prohibit", "icon": "water", "at": [-100, 43], "t0": 5.8, "text": "Dry plains"},
+       {"type": "clouds", "from": [-130, 45], "to": [-116, 45], "t0": 5.0, "blocked_at": -116},
+       {"type": "stamp", "text": "BLOCKED", "at": [-104, 38], "t0": 6.4}
+     ]},
+    {"id": 3, "t0": 8.0, "t1": 12.0, "mode": "dark", "transition_in": "dissolve",
+     "camera": {"from": {"lon": -160, "lat": 62, "zoom": 5.0, "pitch": 30, "bearing": 0}, "to": {"lon": -172, "lat": 66, "zoom": 6.2, "pitch": 34, "bearing": -4}},
+     "layers": [
+       {"type": "region", "ref": "RU", "t0": 8.2, "fill": {"color": "#FD613C", "alpha": 0.75}, "outline": {"glow": "#FD613C"}, "label": {"text": "RUSSIA", "style": "big_name"}},
+       {"type": "region", "ref": "US", "t0": 8.5, "fill": {"color": "#55ECFA", "alpha": 0.75}, "outline": {"glow": "#55ECFA"}},
+       {"type": "measure", "a": [-169, 66], "b": [-166, 65], "text": "3.8 km", "text2": "2.4 miles", "t0": 9.2},
+       {"type": "radar", "at": [-169, 66], "color": "#FFFFFF", "t0": 9.0},
+       {"type": "flag", "iso": "RU", "at": [-178, 62], "t0": 9.8, "eyes": true, "mood": "angry"},
+       {"type": "sticker", "icon": "hiker", "at": [-160, 66], "t0": 10.4}
+     ]}
+  ],
+  "sfx": "auto"
+}
